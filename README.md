@@ -6,6 +6,8 @@ A clean, modular Neovim configuration built to feel familiar to anyone coming fr
 
 The repo folder is the single source of truth: `~/.config/nvim` is symlinked to `./nvim`, so editing files here updates your live setup immediately.
 
+![Neovim Config Screenshot](assets/screenshot.png)
+
 ## Highlights
 
 - **VS Code-friendly shortcuts:** `Ctrl+S` save, `Ctrl+P` file picker, `Ctrl+B` sidebar, `Ctrl+F` search in file, `Ctrl+/` comment, `F2` rename, `F12` go to definition, `Tab`/`Enter` completion.
@@ -60,6 +62,7 @@ README.fa.md               Persian (Farsi) README
 AGENTS.md                  notes for AI coding agents maintaining this repo
 LICENSE                    MIT license
 .gitignore                 ignores swap/backup/OS junk files
+assets/                    screenshots for the READMEs
 nvim/                      the config (symlinked to ~/.config/nvim)
   init.lua                 sets Space as leader, loads config.* modules
   lazy-lock.json           pinned plugin versions (kept in git for reproducibility)
