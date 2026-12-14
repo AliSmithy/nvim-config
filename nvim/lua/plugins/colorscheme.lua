@@ -13,7 +13,7 @@ return {
       mason = true,
       blink_cmp = true,
       treesitter = true,
-      indent_blankline = { enabled = true },
+      indent_blankline = { enabled = true, scope_color = "surface2" },
       native_lsp = { enabled = true },
     },
   },
